@@ -1,15 +1,14 @@
 # Body & Doctors
 
-An interactive website about what doctors think while they work, the body they look after, and how to become one of them.
-Pick an hour of a hospital day and hear that doctor in their own words. Then explore the body map, compare training paths and open free textbooks.
+An interactive website about the human body and the doctors who look after it.
+Choose an organ on the body map, read what it does, and see which doctors treat it, what they study and how long their training takes. You can also open free textbooks.
 
 **[Open the website](https://billy-212.github.io/body-and-doctors/)** | [中文简介](#中文简介)
 
-![Screenshot of the opening screen with the general surgeon’s thoughts at 07:50](docs/screenshot.png)
+![Screenshot of the body map with the heart selected](docs/screenshot.png)
 
 ## Features
 
-- **One hospital day:** 12 doctors, 12 moments, told in the first person. The page changes colour from dawn to night.
 - **Body map** with 11 clickable parts, drawn in SVG, with matching buttons for keyboards and screen readers.
 - **12 doctors** with their work, example study topics and training path.
 - **Search, filters and sorting**, including "shortest training first".
@@ -37,15 +36,15 @@ npm run build   # create the final site in dist/
 
 ```text
 src/
-  data/         organs, doctors, voices and books, stored as plain JavaScript objects
+  data/         organs, doctors and books, stored as plain JavaScript objects
   utils/        functions for searching, sorting and adding up years
-  components/   parts of the page: Shift, BodyMap, DoctorRow, Books…
+  components/   parts of the page: BodyMap, DoctorRow, Books…
   App.jsx       holds the state and connects the parts
   styles.scss   all styles
 tests/          tests for the functions, the data and the page
 ```
 
-1. `App.jsx` remembers the chosen doctor, the selected organ, the filters and the sort order.
+1. `App.jsx` remembers the selected organ, the filters and the sort order.
 2. When one of them changes, React draws the page again.
 3. The list of doctors is calculated each time: first `filterDoctors`, then `sortDoctors`.
 
@@ -59,7 +58,6 @@ Three decisions behind the code:
 
 ## Sources and limits
 
-- **The doctors’ voices are fiction** written for this site. They are not quotes from real doctors.
 - Books are linked, not copied. Each book keeps its own licence, shown next to it.
 - Every organ and doctor on the site links to its sources, such as the US National Institutes of Health, the Bureau of Labor Statistics and medical associations.
 - Training times are for the **United States** only. A four-year bachelor's degree follows [EducationUSA](https://educationusa.state.gov/your-5-steps-us-study/research-your-options/undergraduate). Other countries use different systems.
@@ -76,9 +74,8 @@ The project was built with help from an AI assistant (Claude).
 
 ## 中文简介
 
-这是一个关于医生工作、人体和医学职业的互动网站。选择医院一天中的某个时刻，就能以第一人称“听到”那位医生当时的想法。您还可以点击人体图了解器官，比较各科医生的培训时间，并找到免费教材。
+这是一个关于人体和医生职业的互动网站。点击人体图上的器官，可以了解它的功能、由哪些医生治疗，以及这些医生需要学习什么、培训多长时间。网站还提供免费教材的链接。
 
-- 12 位医生的第一人称独白（虚构内容，并非真实医生的原话）
 - 11 个可点击的人体部位，12 种医生
 - 支持搜索、筛选和按培训时间排序
 - 8 本免费英文教材，附官方链接和许可证

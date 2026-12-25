@@ -1,15 +1,11 @@
 import TrainingPath from './TrainingPath.jsx'
 
-export default function DoctorRow({ doctor, voice, longest, onRead }) {
+export default function DoctorRow({ doctor, longest }) {
   return (
     <article className="doctor">
       <div className="doctor__intro">
         <h3>{doctor.name}</h3>
         <p>{doctor.does}</p>
-        <p className="doctor__voice">{voice.beats[1].text}</p>
-        <button type="button" className="link-button" onClick={() => onRead(doctor.id)}>
-          Read the {doctor.name.toLowerCase()}’s {voice.time}
-        </button>
       </div>
 
       <div>

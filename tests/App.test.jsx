@@ -32,24 +32,6 @@ describe('App', () => {
     expect(heading('Dentist')).not.toBeNull()
   })
 
-  it('lets you hear a doctor from the shift', () => {
-    expect(screen.getByRole('heading', { level: 2, name: 'General surgeon, 07:50' })).not.toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: '10:15 Dentist' }))
-    expect(screen.getByRole('heading', { level: 2, name: 'Dentist, 10:15' })).not.toBeNull()
-    expect(screen.getByText(/not quotes from real doctors/)).not.toBeNull()
-  })
-
-  it('goes on to the next hour and moves focus there', () => {
-    fireEvent.click(screen.getByRole('button', { name: 'Next: Pediatrician, 09:10' }))
-    const title = screen.getByRole('heading', { level: 2, name: 'Pediatrician, 09:10' })
-    expect(document.activeElement).toBe(title)
-  })
-
-  it('starts the day again after the last hour', () => {
-    fireEvent.click(screen.getByRole('button', { name: '21:10 Oral and maxillofacial surgeon' }))
-    expect(screen.getByRole('button', { name: 'Next: Nephrologist, 06:30' })).not.toBeNull()
-  })
-
   it('links every book to its official page', () => {
     const link = screen.getByRole('link', { name: 'Read Microbiology for free' })
     expect(link.getAttribute('href')).toBe('https://openstax.org/details/books/microbiology')

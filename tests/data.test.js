@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { doctors } from '../src/data/doctors.js'
 import { books } from '../src/data/books.js'
-import { voices } from '../src/data/voices.js'
 import { organs } from '../src/data/organs.js'
 import { doctorsForOrgan } from '../src/utils/doctors.js'
 
@@ -12,15 +11,6 @@ describe('site data', () => {
     const doctorIds = doctors.map((doctor) => doctor.id)
     expect(new Set(organIds).size).toBe(organIds.length)
     expect(new Set(doctorIds).size).toBe(doctorIds.length)
-  })
-
-  it('gives every doctor exactly one voice, at a valid time', () => {
-    const speakers = voices.map((voice) => voice.doctorId).sort()
-    expect(speakers).toEqual(doctors.map((doctor) => doctor.id).sort())
-    for (const voice of voices) {
-      expect(voice.time).toMatch(/^([01]\d|2[0-3]):[0-5]\d$/)
-      expect(voice.beats).toHaveLength(3)
-    }
   })
 
   it.each(books)('$title has authors, a licence and an official link', (book) => {
