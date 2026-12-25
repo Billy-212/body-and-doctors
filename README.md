@@ -3,7 +3,7 @@
 An interactive website about what doctors think while they work, the body they look after, and how to become one of them.
 Pick an hour of a hospital day and hear that doctor in their own words. Then explore the body map, compare training paths and open free textbooks.
 
-[中文简介](#中文简介)
+**[Open the website](https://billy-212.github.io/body-and-doctors/)** | [中文简介](#中文简介)
 
 ![Screenshot of the opening screen with the general surgeon’s thoughts at 07:50](docs/screenshot.png)
 
