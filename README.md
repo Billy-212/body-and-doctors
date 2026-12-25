@@ -5,7 +5,9 @@ Choose an organ on the body map, read what it does, and see which doctors treat 
 
 **[Open the website](https://billy-212.github.io/body-and-doctors/)** | [中文简介](#中文简介)
 
-![Screenshot of the body map with the heart selected](docs/screenshot.png)
+![Demo: choosing organs on the body map, searching doctors, free books and the phone version](docs/demo.gif)
+
+[Watch the demo in better quality (MP4, 35 seconds, no sound)](docs/demo.mp4)
 
 ## Features
 
